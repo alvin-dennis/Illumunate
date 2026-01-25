@@ -5,7 +5,7 @@ export const zoneData = [
     tagline: "Mischief served daily",
     description:
       "Discover playful challenges and curiosity-driven learning where rules bend, creativity leads, and skills grow through joyful experimentation.",
-    mascot: "/mascots/mugly.webp",
+    mascot: "/2025/mascots/mugly.webp",
     district: [
       "Kasaragod",
       "Kannur",
@@ -25,7 +25,7 @@ export const zoneData = [
     tagline: "µsic with Body Muscles",
     description:
       "Flex your muscles with creative electronics, coding, and AI storytelling. Festive spirit meets innovative logic to illµnate your journey.",
-    mascot: "/mascots/ponji.webp",
+    mascot: "/2025/mascots/ponji.webp",
     district: ["Thrissur", "Ernakulam", "Idukki", "Kottayam"],
     gradient: "from-amber-500 via-yellow-400 to-amber-500",
     color: "text-accent",
@@ -38,7 +38,7 @@ export const zoneData = [
     tagline: "Certified hope dealer",
     description:
       "Celebrate the festive spirit with cultural performances, community activities, and joyful gatherings. south is where hearts come together.",
-    mascot: "/mascots/emby.webp",
+    mascot: "/2025/mascots/emby.webp",
     district: ["Alappuzha", "Kollam", "Thiruvananthapuram", "Pathanamthitta"],
     gradient: "from-emerald-500 via-green-400 to-emerald-500",
     color: "text-secondary",

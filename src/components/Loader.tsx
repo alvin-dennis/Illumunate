@@ -12,7 +12,6 @@ export default function Loader() {
                         height={170}
                         preload
                         className="h-auto"
-                        priority
                     />
                 </div>
             </div>

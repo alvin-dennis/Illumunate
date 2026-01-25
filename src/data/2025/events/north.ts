@@ -22,7 +22,7 @@ Format: JPG, PNG, PDF, PSD, AI, etc.
 Deadline: 3rd January 2026 ⏰
 
 Let’s color the holiday with festive magic! ✨`,
-    poster: "/events/north/merrycraft.webp",
+    poster: "/2025/events/north/merrycraft.webp",
     link: "https://airtable.com/appGbQllcamSsKWoO/pagSMxrmfCq1aotMJ/form",
   },
   {
@@ -45,7 +45,7 @@ Let’s color the holiday with festive magic! ✨`,
 📢 Winners will be featured on official social media pages
 ⭐ Karma points for participants and winners
 `,
-    poster: "/events/north/santascroll.webp",
+    poster: "/2025/events/north/santascroll.webp",
     link: "https://tinyurl.com/4azcak8t",
   },
   {
@@ -61,7 +61,7 @@ Let’s color the holiday with festive magic! ✨`,
 ❄️All assets used must be properly credited
 ❄️Submissions must be completed before 3 january
 🗓 Event Duration: 30 Dec To  3 Jan`,
-    poster: "/events/north/scratchx.webp",
+    poster: "/2025/events/north/scratchx.webp",
     link: "https://tinyurl.com/mulearn-ScratchX",
   },
   {
@@ -82,7 +82,7 @@ Let’s color the holiday with festive magic! ✨`,
 🎉 Rewards:
 📢 Winning games will be featured on social media pages
 ⭐ Karma points`,
-    poster: "/events/north/robloxgamedev.webp",
+    poster: "/2025/events/north/robloxgamedev.webp",
     link: "https://forms.gle/KdTS8wAUSKVqEhjS7",
   },
   {
@@ -102,7 +102,7 @@ Let’s color the holiday with festive magic! ✨`,
 
 🎉 Rewards:
 ⭐ Karma points for winners`,
-    poster: "/events/north/expectvsreal.webp",
+    poster: "/2025/events/north/expectvsreal.webp",
     link: "https://tally.so/r/yP2NDX",
   },
   {
@@ -128,7 +128,7 @@ Make sure Discord is installed and updated
 Because sometimes the best connections are made while accusing your friends 😄
 
 🔗 Join. Play. Survive.`,
-    poster: "/events/north/amongus.webp",
+    poster: "/2025/events/north/amongus.webp",
     link: "https://discord.gg/twxs8hqX",
   },
   {
@@ -150,7 +150,7 @@ Make it magical. Make it Christmas. 🤍
 🎉 Rewards:
 📢 Winning entries will be featured on social media platforms
 ⭐ Karma points for participants and winners`,
-    poster: "/events/north/musnowverse.webp",
+    poster: "/2025/events/north/musnowverse.webp",
     link: "https://forms.gle/kM9Kix4bfL4p2Akx5",
   },
   {
@@ -168,7 +168,7 @@ Time to prove it on the battlefield.
 
 Sharpen your strategy.
 Lead your clan to glory. 🏆🔥`,
-    poster: "/events/north/clashwars.webp",
+    poster: "/2025/events/north/clashwars.webp",
     link: "https://tinyurl.com/clashwars-mulearn",
   },
   {
@@ -190,7 +190,7 @@ Lead your clan to glory. 🏆🔥`,
 🎬 Netflix Subscription for Winner
 📢 Featuring of winning entries on social media pages
 ⭐ Karma points for participation and winners`,
-    poster: "/events/north/xsnap.webp",
+    poster: "/2025/events/north/xsnap.webp",
     link: "https://tally.so/r/gDePA1",
   },
   {
@@ -210,7 +210,7 @@ Lead your clan to glory. 🏆🔥`,
 🎉 Rewards:
 📢 Winners will be featured on official social media pages
 ⭐ Karma points for participants and winners`,
-    poster: "/events/north/murryquizmas.webp",
+    poster: "/2025/events/north/murryquizmas.webp",
     link: "https://tally.so/r/44B6o5",
   },
   {
@@ -231,7 +231,7 @@ Lead your clan to glory. 🏆🔥`,
 🎉 Rewards:
 📢 Winning websites will be featured on social media pages
 ⭐ Karma points for participants and winners`,
-    poster: "/events/north/muwishes.webp",
+    poster: "/2025/events/north/muwishes.webp",
     link: "https://tinyurl.com/Muwishes",
   },
   {
@@ -250,7 +250,7 @@ Culture: Malabar identity must be clearly visible.
 Originality: Original content only. 
 
 Submission: Upload to Google Drive and share the link in the form. `,
-    poster: "/events/north/malabarsanta.webp",
+    poster: "/2025/events/north/malabarsanta.webp",
     link: "https://forms.gle/wtArip4zfLWyuSTK8",
   },
 ];

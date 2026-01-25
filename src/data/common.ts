@@ -6,7 +6,7 @@ export const navLinks = [
   { name: "Leaderboard", path: "/leaderboard" },
 ];
 
-export const stats:Stat[] = [
+export const stats: Stat[] = [
   { value: 3, label: "Zones" },
   { value: 20, label: "Events", suffix: "+" },
   { value: 30, label: "Colleges", suffix: "+" },
@@ -32,7 +32,6 @@ export const concepts = [
       "Ideas, talents, and stories echo beyond stages—leaving a lasting impact across every zone of Illuminate.",
   },
 ];
-
 
 export const links = [
   { name: "Zones", path: "/zones" },

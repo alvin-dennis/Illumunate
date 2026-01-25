@@ -1,6 +1,6 @@
-import { northEvents } from "@/data/events/north";
-import { centralEvents } from "@/data/events/central";
-import { southEvents } from "@/data/events/south";
+import { northEvents } from "@/data/2025/events/north";
+import { centralEvents } from "@/data/2025/events/central";
+import { southEvents } from "@/data/2025/events/south";
 
 const zonalEvents = {
   north: northEvents,

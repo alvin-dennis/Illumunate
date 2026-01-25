@@ -26,7 +26,7 @@ It’s about making Santa belong.
 	•	Registration Deadline: 30-12-2025 | 12:00 AM
 	•	Event Starts: 30-12-2025 | 12:00 AM
 	•	Project Submission Deadline: 02-01-2026 | 12:00 AM`,
-    poster: "/events/south/musanta.webp",
+    poster: "/2025/events/south/musanta.webp",
     link: "https://forms.gle/pFbdDXZ6LDRoxDvKA",
   },
   {
@@ -48,7 +48,7 @@ It’s about creating a festive, functional, and thoughtful UI grounded in real 
 📤 Submission Deadline: 02 Jan 2026 (12 AM)
 
 Minimal, playful, or warm—your design should feel intentional and user-first.`,
-    poster: "/events/south/musketch.webp",
+    poster: "/2025/events/south/musketch.webp",
     link: "https://forms.gle/ikuiJ6hKaKBWrQ5c8",
   },
   {
@@ -71,7 +71,7 @@ The SantaCraft Creative Challenge is looking for more than just builders; we’r
 🚀Event Date: Jan 04, 2026
 
 Register your team now & etch your legacy in the snow!`,
-    poster: "/events/south/santacraftcreative.webp",
+    poster: "/2025/events/south/santacraftcreative.webp",
     link: "https://docs.google.com/forms/d/1VAkNyTQtuE3O-hRAnIQewylrWXOGY5wH7aOREbnRnAE/",
   },
   {
@@ -134,7 +134,7 @@ Mode: 100% Online (CTFd Platform)
 ✨This is not a guessing game.
 This is where understanding leaves a trace.
  CTF Illuminate — read between the layers.`,
-    poster: "/events/south/ctf.webp",
+    poster: "/2025/events/south/ctf.webp",
     link: "http://makemypass.com/event/ctf-illu-nate",
   },
   {
@@ -157,7 +157,7 @@ Are you the shield or the sword?
 🚀Event Date: Jan 04, 2026
 
 Register your team now & etch your legacy in the snow!`,
-    poster: "/events/south/santacraftsurvival.webp",
+    poster: "/2025/events/south/santacraftsurvival.webp",
     link: "https://docs.google.com/forms/d/1VAkNyTQtuE3O-hRAnIQewylrWXOGY5wH7aOREbnRnAE/",
   },
   {
@@ -181,7 +181,7 @@ The event has two rounds:
  Mode: Online
 Open to all
 LAST DATE TO REGISTER:- DECEMBER 31`,
-    poster: "/events/south/santastartuppitch.webp",
+    poster: "/2025/events/south/santastartuppitch.webp",
     link: "https://makemypass.com/event/santas-shark-tank",
   },
   {
@@ -202,7 +202,7 @@ It’s about timing, creativity, and making people smile~one meme at a time...
 🏆 Judging Criteria: Creativity
 
 Whether it’s subtle humor or laugh-out-loud content, let your meme reflect the festive spirit and stand out!`,
-    poster: "/events/south/memex.webp",
+    poster: "/2025/events/south/memex.webp",
     link: "https://tinyurl.com/MEME-88",
   },
   {
@@ -223,7 +223,7 @@ Who is an Elf and Reindeer?🤔
 📅 Submission Date: Jan 2  
 
 ✨ Create. Innovate. Get hired by Santa.`,
-    poster: "/events/south/santahiringvibathon.webp",
+    poster: "/2025/events/south/santahiringvibathon.webp",
     link: "https://tinyurl.com/santahiring",
   },
   {
@@ -250,7 +250,7 @@ Who is an Elf and Reindeer?🤔
 ⏱️ Time: 4 pm to 7pm
 
  ✨ Be a part of the experience and let your talent shine at μEcho 💛`,
-    poster: "/events/south/muecho.webp",
+    poster: "/2025/events/south/muecho.webp",
     link: "https://tinyurl.com/muecho88",
   },
   {
@@ -271,7 +271,7 @@ Now’s your chance to reimagine his true identity with a fun, light-hearted twi
 🎁 Don’t just celebrate Christmas — redraw it.
 
 Santa might be closer than you think😉`,
-    poster: "/events/south/whoissanta.webp",
+    poster: "/2025/events/south/whoissanta.webp",
     link: "https://forms.gle/BEicek8MfH6GJwZx9",
   },
   {
@@ -290,7 +290,7 @@ Prompt-a-Palooza is a Christmas-themed AI prompt art competition where creativit
 Think you’ve got what it takes to turn prompts into art?
 Step in, experiment, and surprise yourself. ✨
 `,
-    poster: "/events/south/promptapalooza.webp",
+    poster: "/2025/events/south/promptapalooza.webp",
     link: "https://makemypass.com/event/prompt-a-palooza",
   },
   {
@@ -317,7 +317,7 @@ People who enjoy analysing situations and questioning narratives
 🎁 Rewards: Exciting µLearn goodies
 
 🎄 Will justice be served?`,
-    poster: "/events/south/christmascourtroom.webp",
+    poster: "/2025/events/south/christmascourtroom.webp",
     link: "https://makemypass.com/event/christmas-courtroom",
   },
   {
@@ -342,7 +342,7 @@ Just a story — from inside the suit.
 
 No exaggeration. No clichés.
 Just a story that reminds us Santa is not a myth—but a man.`,
-    poster: "/events/south/santablog.webp",
+    poster: "/2025/events/south/santablog.webp",
     link: "https://makemypass.com/event/behind-the-beard-man",
   },
 ];

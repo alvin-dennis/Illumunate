@@ -25,7 +25,7 @@ Build your own Lightning Christmas Tree
 🏆 Arduino UNO
 ✨ Karma Points
 We’re here to test your creativity × electronics ⚡`,
-    poster: "/events/central/twinklingtunes.webp",
+    poster: "/2025/events/central/twinklingtunes.webp",
     link: "https://forms.gle/eBzSLXMGv2CTWzNJ6",
   },
   {
@@ -56,7 +56,7 @@ Perfect for beginners who want to see how webpages are visually built, without s
 
 Never coded a full webpage before? This is your friendly, festive start.
 If you can imagine a snowman, you can code one here. Come for the learning, stay for the fun and creative chaos! ❄️`,
-    poster: "/events/central/codeasnowman.webp",
+    poster: "/2025/events/central/codeasnowman.webp",
     link: "https://airtable.com/applurWRIdGUDbXcf/pagkbJWsjmhJdaIoP/form",
   },
   {
@@ -82,7 +82,7 @@ Time to find out! Design the most creative, hilarious, and jaw-dropping resume f
 Because making Santa's resume is way more fun than making your own! Plus, show the world your creative genius and stand a chance to win amazing prizes! 🎁
 
 Time to make Santa's Resume merrier than ever! 🎅🎁`,
-    poster: "/events/central/santaresume.webp",
+    poster: "/2025/events/central/santaresume.webp",
     link: "https://forms.gle/z7gSNKryzZfnJXKs9",
   },
   {
@@ -110,7 +110,7 @@ Focus Areas :
 🤔 Why join? 
 Because your perspective matters! One word can spark a thousand conversations and capture what we all felt but couldn't express. Be the voice of the community! 🎤✨
 One word. Infinite meaning. Make it count ! 💫`,
-    poster: "/events/central/wordoftheyear.webp",
+    poster: "/2025/events/central/wordoftheyear.webp",
     link: "https://forms.gle/caxNxrFHrX8PoubQ6",
   },
   {
@@ -135,7 +135,7 @@ You'll get a special website and access code to track your journey, and watch yo
 Because adventure awaits! Test your detective skills, race against time, and help Santa complete his magical journey. Plus, bragging rights for being the ultimate mystery solver! 🏆🎁
 
 The hunt is on—let the adventure begin`,
-    poster: "/events/central/treasurehunt.webp",
+    poster: "/2025/events/central/treasurehunt.webp",
     link: "https://forms.gle/gEt4mfsybFD7VefK9",
   },
   {
@@ -155,7 +155,7 @@ Limited weapons. Strict combat rules. Pure holiday chaos. This isn't your averag
 
 🤔 Why join?
 Because gaming gets even better when you add Christmas madness to it! Test your BGMI skills in a unique festive format, follow the challenge of restricted gameplay, and prove you're the ultimate Santa survivor or Hunter champion! 🏆🎄`,
-    poster: "/events/central/hunterclaus.webp",
+    poster: "/2025/events/central/hunterclaus.webp",
     link: "https://forms.gle/woKa5gnCdAb3R4sh8",
   },
   {
@@ -182,7 +182,7 @@ Focus Areas:
 Because every great idea needs a voice, and every voice deserves to be heard! Sharpen your reasoning skills, learn the art of persuasion, and discover the power of words. 🎯✨
 
 May the best argument win! 🏆💬`,
-    poster: "/events/central/debate.webp",
+    poster: "/2025/events/central/debate.webp",
     link: "https://airtable.com/app8ocByORGDmAi5u/pagOt2ZZhpjNuRbvX/form",
   },
   {
@@ -215,7 +215,7 @@ Focus Areas:
 
 🤔 Why join? 
 Because every world-changing idea starts with someone brave enough to share it! Sharpen your pitching skills, gain confidence, and connect with fellow innovators. Who knows? Your idea might just be the next big thing! 💼💡`,
-    poster: "/events/central/thinkovation.webp",
+    poster: "/2025/events/central/thinkovation.webp",
     link: "https://forms.gle/v6fUHboppM98Xsu19",
   },
   {
@@ -243,7 +243,7 @@ Focus Areas:
 🤔 Why join?
 Because designing for Santa is way cooler than any regular portfolio project! Push your creative boundaries and build something that'll make even the elves jealous ! 💡
 Code it. Design it. Make it magical! ✨🖥️`,
-    poster: "/events/central/santaportfolio.webp",
+    poster: "/2025/events/central/santaportfolio.webp",
     link: "https://airtable.com/appX1hCO1nqyGm8Ar/pagxReq9qrIcSHnqy/form",
   },
   {
@@ -271,7 +271,7 @@ Focus Areas:
 Because building a bot that spreads Christmas cheer while solving real community challenges is the ultimate developer flex! Sharpen your coding skills and create something that actually makes a difference.🏆💻
 
 Code. Deploy. Spread the cheer! 🎄💚`,
-    poster: "/events/central/codetoeve.webp",
+    poster: "/2025/events/central/codetoeve.webp",
     link: "https://airtable.com/appt8Tm0mZgUzDw13/paggU4MSTHu8HIuHC/form",
   },
   {
@@ -298,7 +298,7 @@ Focus Areas:
 
 🤔 Why join? 
 Because Santa's story deserves to be told YOUR way!  And who knows? You might just create the most heartwarming vlog of the season! 🎁❤️`,
-    poster: "/events/central/santavlog.webp",
+    poster: "/2025/events/central/santavlog.webp",
     link: "https://forms.gle/MSN5GEgFSwvKev1j8",
   },
 ];

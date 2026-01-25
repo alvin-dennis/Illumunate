@@ -5,9 +5,9 @@ import { useSearchParams, useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { toast } from "sonner"
-import { northEvents } from "@/data/events/north";
-import { centralEvents } from "@/data/events/central";
-import { southEvents } from "@/data/events/south";
+import { northEvents } from "@/data/2025/events/north";
+import { centralEvents } from "@/data/2025/events/central";
+import { southEvents } from "@/data/2025/events/south";
 import { zoneStyles, zones } from "@/data/zones";
 
 import {
@@ -30,7 +30,7 @@ export default function Events() {
 
     const activeZone =
         (searchParams.get("zone") as "north" | "central" | "south") || "central";
-    
+
     const zonalEvents = {
         north: northEvents,
         central: centralEvents,
