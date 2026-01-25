@@ -166,13 +166,13 @@ const Results = () => {
                                                         )}
                                                     </MotionDiv>
                                                     <div className="flex-1 min-w-0 relative z-10">
-                                                        <h3 className="text-xl md:text-2xl uppercase text-foreground truncate transition-all duration-300">
+                                                        <h3 className="text-md md:text-2xl uppercase text-foreground truncate transition-all duration-300">
                                                             {college.name}
                                                         </h3>
                                                     </div>
                                                     <div className="relative z-10 text-right">
                                                         <MotionDiv
-                                                            className="text-4xl md:text-5xl"
+                                                            className="text-2xl md:text-5xl"
                                                             style={{
                                                                 color: college.rank <= 3 ? rankStyle.color : 'hsl(var(--foreground))',
                                                                 textShadow: college.rank <= 3 ? `0 0 30px ${rankStyle.color}60` : 'none',
